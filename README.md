@@ -4,6 +4,12 @@
   'The Walk'  <->  'Man on Wire'
   Scor cosine similarity: 0.5771
 
+  Are sens:
+  
+  -> The Walk: The story of French high-wire artist Philippe Petit's attempt to cross the Twin Towers of the World Trade Center in 1974.
+  
+  -> Man on Wire: On August 7th 1974, French tightrope walker Philippe Petit stepped out on a high wire, illegally rigged between New York's World Trade Center twin towers, then the world's tallest buildings. After nearly an hour of performing on the wire, 1,350 feet above the sidewalks of Manhattan, he was arrested. This fun and spellbinding documentary chronicles Philippe Petit's "highest" achievement.
+
 #### TOP 3 FILME SIMILARE (exemplu, primele 15 filme)
   Avatar:
      Apollo 18 (0.19), The American (0.17), The Matrix (0.13)
