@@ -1,3 +1,25 @@
+# Lab 06: Recombee - interacțiuni și recomandări
+
+Scriptul [`lab06/recombee_interactions.py`](lab06/recombee_interactions.py) generează utilizatori și interacțiuni de tip `AddDetailView`, le trimite în Recombee în loturi (`Batch`) și rulează `RecommendItemsToUser`.
+
+## Interacțiuni trimise
+- Utilizatori generați: `user_001` .. `user_020` + `demo_user` (utilizator demonstrativ)
+- Interacțiuni `AddDetailView`: 153 în total (peste minimul de 100 cerut)
+- Trimise în loturi de câte 100 prin `Batch`, cu `cascade_create=True` (utilizatorii sunt creați automat)
+- `demo_user` are câteva vizualizări inițiale pe primele item-uri din catalog
+- Verificate în Recombee Admin UI (secțiunile **Users** și **Interactions**)
+
+## Exemplu de recomandări (`RecommendItemsToUser` pentru `demo_user`)
+Apel cu `return_properties=True`:
+
+```
+  1. itemId=14560 | title=Paul Blart: Mall Cop | genres=Action Adventure Comedy Family
+  2. itemId=274854 | title=The Last Witch Hunter | genres=Fantasy Action Adventure
+  3. itemId=39563 | title=The Eclipse | genres=Drama Horror Romance
+  4. itemId=14165 | title=Ta Ra Rum Pum | genres=Family Comedy Romance
+  5. itemId=2008 | title=The Promise | genres=Fantasy Drama Action Thriller Romance
+```
+
 # Lab 05: Cosine Similarity
 
 #### CEA MAI ASEMANATOARE PERECHE DE FILME
